@@ -1,7 +1,1 @@
-{
-    "functions": {
-        "api/test-isolation.js": {
-            "runtime": "edge"
-        }
-    }
-}
+{}
